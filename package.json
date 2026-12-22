@@ -1,0 +1,1 @@
+{"description":"Funniest one-line excuse for forgetting to reply — a single standalone sentence, 200 characters or fewer.","engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"u-anhtan7d123-funniest-one-line-excuse-for-forgetting-49a72a62","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
