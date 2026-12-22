@@ -22,9 +22,12 @@ Requires Node.js 22 or newer. No dependencies.
 node main.ts
 ```
 
-This validates that the entry is a single line of 1–200 characters, writes it
-to `/output/entry.txt` (falling back to `./entry.txt` if `/output` is not
-writable), and prints the line with its character count.
+This validates that the entry is a single standalone sentence — one line of
+1–200 characters, capitalised, ending in exactly one terminal punctuation
+mark, with no URL, markdown, control characters, or doubled/edge spaces —
+writes it to `/output/entry.txt` (falling back to `./entry.txt` if `/output`
+is not writable), reads the file back to verify it matches the validated
+entry exactly, and prints the line with its character count.
 
 ## License
 
